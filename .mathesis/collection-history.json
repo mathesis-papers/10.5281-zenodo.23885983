@@ -1,0 +1,25 @@
+{
+  "schema": "mathesis.collection-history.v1",
+  "sha256": {
+    "versions/v2/.mathesis/generated.json": "5a9b155dce83e53a164a96ad2fefe64430671961928e712b6bb6d0d84c9014ad",
+    "versions/v2/CHANGELOG.md": "96f9bb8732056f4b1d47b43241428070acecc224038db9b7879dd1b3b3b3062b",
+    "versions/v2/CITATION.cff": "92f412aa702f570875b5450e6959441963bc401f1f1960b19ac7040184d77723",
+    "versions/v2/CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "versions/v2/LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+    "versions/v2/README.md": "6ffa3547771ab75d1f94f9ae12ac6e86e7a93d84213f3ca15d96f9d7f26701be",
+    "versions/v2/formalization/nodes.json": "2fc50f83d4c6998236ccd2fc58172107a20e49b4d2be17ca687321db75361677",
+    "versions/v2/manuscript/README.md": "19a1711811d8c0d2894d55bd1d297ae3892b5ed3af0d7973b42dad1bd0c97e57",
+    "versions/v2/manuscript/check.py": "22ac8f6937baa416492f417d30e16c5591218bbd4903abf9870ed5253a2ba5c2",
+    "versions/v2/manuscript/metadata.json": "c81f0ba305d38e169f25de3305ebb8eb8cfb85ceba0d8c08f73c975ff2b9f504",
+    "versions/v2/manuscript/note.tex": "0eb9cfe6c9bf7a99f5ad166f57c98dffe3105bf92479d2d23e4a501e3ff13904",
+    "versions/v2/manuscript/source-manifest.json": "d61a2af5a27d94f88b806072677d772576a9dca10a43d2d62d2c631701d22246",
+    "versions/v2/paper.json": "4aae5c5af2818e01454b5c3d43a9702ce39b35fa535629470933450e25ac390c",
+    "versions/v2/paper.pdf": "805cf769eb415c69e5fad5bc5a595cdb7d17a484ece2c18e649165213d1a3a26",
+    "versions/v2/publication/paper.json": "8f46c532e95b120f2fd01c4b6bef5eccbc2db1268ece25fd99920daf27b93b07",
+    "versions/v2/publication/paper.pdf": "805cf769eb415c69e5fad5bc5a595cdb7d17a484ece2c18e649165213d1a3a26",
+    "versions/v2/publication/source.archive": "864a589fac81968f5d9ac782ccee5a312deeed7e1c5fcddb3df23c1048a808fb",
+    "versions/v2/source.archive": "864a589fac81968f5d9ac782ccee5a312deeed7e1c5fcddb3df23c1048a808fb"
+  },
+  "source_commit": "26f08884f23b38b16b6aea94abee72ec6b31177a",
+  "work": "user3-2026-orthogonal-absolute-product-minimum"
+}
